@@ -17,16 +17,7 @@ A backend REST API demonstrating SQL integration, filtering, and pagination usin
 
 ---
 
-## Project Structure
 
-task-manager-api/
-├── config/
-├── controllers/
-├── models/
-├── routes/
-├── server.js
-├── package.json
-└── .gitignore
 
 ---
 
