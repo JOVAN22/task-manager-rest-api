@@ -15,9 +15,6 @@ A backend REST API demonstrating SQL integration, filtering, and pagination usin
 - dotenv
 - MVC architecture
 
----
-
-
 
 ---
 
